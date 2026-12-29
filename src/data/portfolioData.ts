@@ -61,6 +61,95 @@ export const CAPABILITIES = [
 
 export const PROJECTS: Project[] = [
   {
+    id: 'formsaathi',
+    title: 'FormSaathi — Exam Form & Document Helper',
+    category: 'Web & Platforms',
+    featured: true,
+    tagline: 'One-stop exam form & document preparation portal for SSC, UPSC, IBPS, RRB & State PSC.',
+    description:
+      'A web portal and PWA built to simplify Indian government exam applications. Helps candidates crop, compress, and format photos, signatures, and PDFs to exact exam specifications with dark/light mode support.',
+    highlights: [
+      'Client-side image cropping & compression tailored for exam upload limits',
+      'Built-in PDF assembly & manipulation powered by pdf-lib',
+      'Supabase backend integration with installable PWA experience',
+    ],
+    tech: ['React', 'TypeScript', 'Tailwind CSS', 'Supabase', 'pdf-lib'],
+  },
+  {
+    id: 'android-doctor',
+    title: 'Android Doctor v1.5',
+    category: 'Mobile & Apps',
+    featured: true,
+    tagline: '61 KB native Android diagnostics, 165Hz speaker cleaner & APK bug detector.',
+    description:
+      'An ultra-lightweight (~61 KB) native Android diagnostics and repair app (Android 5.1 to 14–17+) with zero external libraries and zero ads, paired with a 16-language download website featuring a live Web Audio 165Hz tone preview.',
+    highlights: [
+      '0–100 Health Score covering RAM, storage, battery, root, test-keys & security patch',
+      '165Hz acoustic speaker dust/water cleaner, APK Doctor & safe deep junk scanner',
+      'Hardware tests (dead-pixel, ghost-touch, network DNS) & Hinglish/English/Hindi UI',
+    ],
+    tech: ['Java', 'Native Android', 'AudioTrack', 'Zero-Dependency', 'HTML/CSS/JS'],
+  },
+  {
+    id: 'nox-ai',
+    title: 'NOX AI — Desktop AI Assistant',
+    category: 'AI & Agents',
+    featured: true,
+    tagline: 'Rust-powered Windows AI assistant with Local Ollama, Cloud LLMs & Local RAG.',
+    description:
+      'A privacy-first Windows desktop AI assistant built with Rust, Tauri 2, SQLite, React, and TypeScript. Supports local Ollama inference, cloud OpenAI-compatible providers secured in Windows Credential Manager, document RAG, and voice controls.',
+    highlights: [
+      'Dual-mode AI: local Ollama auto-detection + OpenAI/OpenRouter/Groq via OS keyring',
+      'Local RAG over PDF, DOCX, TXT & MD with SQLite persistence & source attribution',
+      'Push-to-Talk voice assistant, live CPU/RAM diagnostics & on-demand clipboard tools',
+    ],
+    tech: ['Rust', 'Tauri 2', 'SQLite', 'React', 'TypeScript', 'Ollama / RAG'],
+  },
+  {
+    id: 'minichat',
+    title: 'MiniChat — Offline Chat & File Sharing',
+    category: 'Security & Real-Time',
+    featured: true,
+    tagline: 'Free offline chat & file sharing for old Android (4.1–14+) and Windows Desktop.',
+    description:
+      'A lightweight cross-platform communication app for direct Wi-Fi and Hotspot messaging, photo, video, and document sharing without relying on internet connectivity, paired with a dedicated download website.',
+    highlights: [
+      'Works across Android 4.1 to 14+ and Windows Desktop over local Wi-Fi / Hotspot',
+      'Fast offline transfer for text messages, photos, videos & documents',
+      'Dedicated web download hub for APK and desktop builds',
+    ],
+    tech: ['Android (Gradle)', 'Desktop App', 'Local Wi-Fi / Hotspot', 'File Sharing'],
+  },
+  {
+    id: 'linkdesk',
+    title: 'LinkDesk — Remote Screen Sharing & Control',
+    category: 'Security & Real-Time',
+    featured: true,
+    tagline: 'AnyDesk-style cross-platform remote access with a 7-digit device code.',
+    description:
+      'A cross-platform remote screen sharing and control suite connecting Desktop ↔ Desktop, Mobile ↔ Desktop, and Mobile ↔ Mobile using a clean 7-digit unique device code, WebRTC streaming, and native Win32/Android control agents.',
+    highlights: [
+      'WebRTC hardware-accelerated screen sharing with Node.js WebSocket signaling & TURN',
+      'Zero-dependency Python Win32 agent for real remote mouse & keyboard control',
+      'Native Kotlin Android app using MediaProjection & AccessibilityService',
+    ],
+    tech: ['WebRTC', 'Node.js', 'WebSockets', 'Python (Win32)', 'Kotlin Android'],
+  },
+  {
+    id: 'multiscreen-cast',
+    title: 'MultiScreen Cast — Wireless Android Hub',
+    category: 'Mobile & Apps',
+    tagline: 'Cast & control multiple Android phones wirelessly in a laptop grid.',
+    description:
+      'A desktop utility to wirelessly mirror and control multiple Android phones side-by-side on a laptop screen using mouse and keyboard, with no-USB Android 11+ pairing and 1-click USB-to-Wi-Fi switching for older devices.',
+    highlights: [
+      'Auto-grid screen wall with Focus Mode, saved phones & quality presets',
+      'No-USB wireless pairing (Android 11+) and 1-click USB → Wi-Fi migration',
+      'Group actions: Home, Back, Recents, Wake, Screenshot & text/URL broadcast',
+    ],
+    tech: ['Python', 'ADB', 'scrcpy', 'Android', 'Desktop GUI'],
+  },
+  {
     id: 'chatme',
     title: 'ChatMe — E2EE Messaging & Calling',
     category: 'Security & Real-Time',
@@ -225,11 +314,11 @@ export const SKILL_GROUPS = [
     title: 'AI & LLM Engineering',
     items: [
       'LLM Integration',
-      'Local LLMs',
+      'Local LLMs (Ollama)',
+      'Local RAG Pipelines',
       'AI Agents',
       'Prompt Engineering',
       'API Key Orchestration',
-      'AI-Powered Web Apps',
     ],
   },
   {
@@ -237,32 +326,32 @@ export const SKILL_GROUPS = [
     items: [
       'React',
       'TypeScript',
-      'JavaScript (ES6+)',
-      'Node.js',
-      'REST APIs',
+      'Tailwind CSS',
+      'Node.js & REST APIs',
+      'Supabase',
       'HTML5 & Modern CSS',
     ],
   },
   {
-    title: 'Mobile & Real-Time',
+    title: 'Mobile, Desktop & Real-Time',
     items: [
-      'Mobile App Development',
+      'Native Android (Java / Kotlin)',
+      'Rust & Tauri 2 (Desktop)',
+      'WebRTC (Audio/Video & Remote)',
+      'WebSockets & E2EE',
       'Mobile Web Apps (PWA)',
-      'WebRTC (Audio/Video)',
-      'WebSockets',
-      'End-to-End Encryption',
-      'File Sharing Systems',
+      'ADB / scrcpy & Win32',
     ],
   },
   {
     title: 'Engineering & Tools',
     items: [
+      'Python',
+      'SQLite',
       'Git & GitHub',
       'System Architecture',
       'App Distribution Portals',
-      'UI/UX Design',
       'Vite',
-      'Problem Solving (CSE)',
     ],
   },
 ];
